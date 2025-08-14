@@ -1,20 +1,45 @@
 # PBI_M_Language_Automation_Multiple_Columns_Renaming
 
-## BUSINESS NEEDED
+This is a M coding project, to standarizad and automate Power Query tranformations, when renaming m9ultiple columns is necessary in the ETL process. 
 
-A outsourcing company works with many different clients in sales, hospitality and pormoting porducts ecventas.
+## 1. Project Overview & Motivation
 
-Despite lot of the projects have almost the same struture, each campaighn report has the same questions written in different ways.
+This project is based on a real problem faced.
 
-The company hasn't way to immediatelly avoid the questions being writen in different ways. But the data team need to optimize the reports buildinf in the small projects, to be able to dedicate better to the complex projects.
+A outsourcing company works with many different clients accross multiple sectors, as sales, hospitality and retail. 
 
-Also, each projec, despite having arounf 80% of same typpe of questions, each one has you oun specific data needs, so it´s not possible to buil a 100% PBI standarized report.
+Despite lot of the projects have almost the same struture, each campaign report can have the same subjecr questions written in different ways.
 
-## TARGET
+The company needs to standarizad the semantic model, by transforming columns names, targeting to have up to 90% of the PBI report buildings, once the final columns name will be allays the same and also the base measures will be aomatically calculate, once will be referencing the same columns. 
+#### Focus M Function:
 
-BuilD a model which will have the stantarizad information being transformed and calculated automaticatly,
+```sh
+list.zip
+```
 
-### METODOLOGY
+## 2. Data Sources
+
+Description of the datasets used.
+
+Links to public sources or details on how to obtain the data.
+
+Data licenses and restrictions.
+
+- xlsx. file <> 
+- list headers builded automatically from all files from a Sharepoint <repository>
+
+## 3.  Analysis / Methodology
+
+Summary of techniques used (e.g., EDA, statistical models, ML pipelines).
+
+Key decisions and reasoning.
+
+## 4. Results & Visualizations
+
+Main findings.
+Plots, charts, or dashboards.
+Key metrics.
+
 
 
 
